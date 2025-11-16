@@ -1,0 +1,66 @@
+*{
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body{
+  margin: 0px;
+  background-color: rgb(27, 26, 26);
+}
+
+header{
+  background-color:purple;
+  padding: 5px;
+  color: white;
+}
+
+main{
+  background-color: whitesmoke;
+  color: purple;
+  width: 400px;
+  margin: auto;
+  padding: 25px;
+}
+
+footer{
+  background-color: purple;
+  padding: 10px;
+  color: white;
+}
+
+img{
+  width: 100%;
+}
+
+div{
+  margin-top: 10px;
+  padding: 10px;
+  border-bottom: 1px solid blueviolet;
+}
+
+.posteo{
+  background-color: bisque;
+}
+
+.anuncio{
+  background-color: yellow;
+}
+
+#foto-perfil{
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+}
+
+#nombre-perfil{
+  font-family: "Spectral", serif;
+  font-weight: bold;
+  font-style: normal;
+  border-bottom: 1px solid black;
+  font-size: 20px;
+}
+
+h2{
+  text-align: center;
+  font-size: 30px;
+}
